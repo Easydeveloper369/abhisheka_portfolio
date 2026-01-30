@@ -39873,7 +39873,7 @@ if(r.$2(a,j)>0){s[b]=j
 b=o}}s[b]=a}}
 A.Kw.prototype={
 N(a){var s=null
-return new A.yg(B.Ko,"Flutter Developer Portfolio",A.tL(s,s,"Roboto",B.l,B.cf,s,A.awm(A.aE())),!1,s)}}
+return new A.yg(B.Ko,"Abhishek A | Flutter Developer",A.tL(s,s,"Roboto",B.l,B.cf,s,A.awm(A.aE())),!1,s)}}
 A.yZ.prototype={
 am(){var s=null,r=t.A
 return new A.D6(A.LH(),new A.bn(s,r),new A.bn(s,r),new A.bn(s,r),new A.bn(s,r),new A.bn(s,r),new A.bn(s,t.sW),s,s)}}
